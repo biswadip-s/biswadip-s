@@ -1,223 +1,196 @@
-<!-- ======================= HEADER ======================= -->
- 
 <div align="center">
  
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0F172A,50:0E75B6,100:38BDF8&height=240&section=header&text=Biswadip%20Samadder&fontSize=58&fontColor=FFFFFF&fontAlignY=40&desc=Full%20Stack%20Developer%20%E2%80%A2%20Java%20%E2%80%A2%20Spring%20Boot%20%E2%80%A2%20REST%20APIs&descAlignY=62&descSize=18&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=cylinder&color=gradient&customColorList=12,20,24&height=230&section=header&text=BISWADIP%20SAMADDER&fontSize=50&fontColor=ffffff&fontAlignY=42&desc=%3C%20Full%20Stack%20Developer%20%2F%3E&descAlignY=66&descSize=22&animation=twinkling" width="100%"/>
  
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=760&height=50&lines=I+build+clean%2C+scalable+web+applications.;Java+%E2%80%A2+Spring+Boot+%E2%80%A2+React+%E2%80%A2+SQL+%E2%80%A2+MongoDB;From+database+design+to+responsive+UI.;Open+to+internships%2C+full-time+roles+%26+freelance." alt="Typing animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2800&pause=700&color=00F5D4&center=true&vCenter=true&width=700&height=45&lines=%24+whoami+%E2%86%92+Java+%26+Spring+Boot+developer;%24+building+%E2%86%92+secure+REST+APIs+%26+React+apps;%24+status+%E2%86%92+open+to+work+%F0%9F%9A%80;%24+coffee+%E2%86%92+loading..." alt="typing"/>
  
 <br/>
  
-<a href="https://biswadip-portfolio.vercel.app/"><img src="https://img.shields.io/badge/🌐_Portfolio-0E75B6?style=for-the-badge" alt="Portfolio"/></a>
-<a href="https://biswadip-portfolio.vercel.app/resume.pdf"><img src="https://img.shields.io/badge/📄_Resume-111827?style=for-the-badge" alt="Resume"/></a>
-<a href="mailto:biswadipsamadder@gmail.com"><img src="https://img.shields.io/badge/✉️_Hire_Me-D14836?style=for-the-badge" alt="Email"/></a>
-<a href="https://github.com/biswadip-s"><img src="https://img.shields.io/github/followers/biswadip-s?label=Follow&style=for-the-badge&logo=github&color=0E75B6" alt="Followers"/></a>
- 
-<br/><br/>
- 
-<img src="https://img.shields.io/badge/Status-Open%20to%20Work-22C55E?style=flat-square&logo=checkmarx&logoColor=white"/>
-<img src="https://img.shields.io/badge/Location-Kolkata%2C%20India-0E75B6?style=flat-square&logo=googlemaps&logoColor=white"/>
-<img src="https://img.shields.io/badge/Education-MCA%20(2027)-6366F1?style=flat-square&logo=academia&logoColor=white"/>
-<img src="https://komarev.com/ghpvc/?username=biswadip-s&label=Profile%20Views&color=0E75B6&style=flat-square"/>
+<a href="https://biswadip-portfolio.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-00F5D4?style=for-the-badge&logo=vercel&logoColor=black"/></a>
+<a href="https://biswadip-portfolio.vercel.app/resume.pdf"><img src="https://img.shields.io/badge/RESUME-9B5DE5?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"/></a>
+<a href="mailto:biswadipsamadder@gmail.com"><img src="https://img.shields.io/badge/EMAIL-F15BB5?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://github.com/biswadip-s"><img src="https://img.shields.io/badge/GITHUB-0D1117?style=for-the-badge&logo=github&logoColor=white"/></a>
  
 </div>
  
----
+<br/>
  
-## 👋 About Me
+## 〔 `01` 〕 Who Am I?
+ 
+```java
+public class Biswadip extends Developer implements Learner, Builder {
+ 
+    private final String name     = "Biswadip Samadder";
+    private final String location = "Kolkata, India 🇮🇳";
+    private final String degree   = "MCA @ RCCIIT (2027)";   // BCA: Techno India Institute of Technology, 2025
+ 
+    private final String[] backend  = {"Java", "Spring Boot", "Spring Security + JWT", "REST APIs", "JDBC"};
+    private final String[] frontend = {"React", "JavaScript", "HTML5", "CSS3"};
+    private final String[] database = {"MySQL", "Oracle SQL", "MongoDB"};
+ 
+    public String currentFocus() {
+        return "Secure backends, clean architecture, real-world projects";
+    }
+ 
+    public boolean isOpenToWork() {
+        return true;   // internships • full-time • freelance
+    }
+}
+```
+ 
+<br/>
+ 
+## 〔 `02` 〕 Tech Arsenal
+ 
+<div align="center">
+ 
+<img src="https://skillicons.dev/icons?i=java,spring,maven,react,js,html,css,mysql,mongodb,oracle,git,github,postman,vscode&perline=7" />
+ 
+<br/><br/>
+ 
+<img src="https://img.shields.io/badge/Spring%20Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white"/>
+<img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white"/>
+<img src="https://img.shields.io/badge/REST%20API-00F5D4?style=flat-square&logoColor=black"/>
+<img src="https://img.shields.io/badge/JDBC-111827?style=flat-square"/>
+<img src="https://img.shields.io/badge/Shopify%20Liquid-7AB55C?style=flat-square&logo=shopify&logoColor=white"/>
+<img src="https://img.shields.io/badge/OOP-9B5DE5?style=flat-square"/>
+ 
+</div>
+ 
+<br/>
+ 
+## 〔 `03` 〕 Featured Projects
  
 <table>
 <tr>
-<td width="60%" valign="top">
+<td width="50%" valign="top">
  
-I'm a **Full Stack Developer** and **MCA student** who enjoys turning ideas into reliable, user-friendly software. I work across the whole stack: responsive interfaces, secure REST APIs and well-structured relational databases.
+#### 📍 **FixNear** · *Civic Issue Platform*
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000?style=flat-square&logo=jsonwebtokens)
  
-I care about **clean code, solid architecture and shipping real things**, from a team project with JWT authentication to a live Shopify store used by real customers.
+Citizens report local problems; authorities track and resolve them. JWT-secured, bilingual (English / বাংলা).
  
-**What I'm focused on right now**
- 
-- ☕ Advanced Java and Spring Boot
-- 🔐 Secure REST APIs (Spring Security + JWT)
-- 🗄️ Database design (MySQL, MongoDB)
-- ⚛️ Modern frontends with React
-- 🌱 Open-source contribution
+[**→ Source Code**](https://github.com/biswadip-s/REPO_NAME_FIXNEAR)
  
 </td>
-<td width="40%" valign="top">
+<td width="50%" valign="top">
  
-### ⚡ Quick Facts
+#### 📚 **LibraTrack** · *Library REST API*
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
  
-🎓 **MCA** @ RCCIIT, Kolkata (2027)
-🎓 **BCA** @ Techno India Institute of Technology (2025)
-📍 **Kolkata, India**
-💼 **Deloitte** Job Simulation (Sep 2026)
-🛠️ Backend-leaning full stack
+Spring Boot REST API with full CRUD, validation, exception handling and a relational MySQL schema.
  
-> *Build → Learn → Improve → Repeat*
+[**→ Source Code**](https://github.com/biswadip-s/REPO_NAME_LIBRATRACK)
+ 
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+ 
+#### 🏋️ **FitGo** · *Fitness & Grocery Manager*
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+ 
+Full-stack app with a normalized SQL schema, OOP backend and a mobile-first responsive UI.
+ 
+[**→ Source Code**](https://github.com/biswadip-s/REPO_NAME_FITGO)
+ 
+</td>
+<td width="50%" valign="top">
+ 
+#### 💎 **GrahaRatna** · *Live Shopify Store*
+![Shopify](https://img.shields.io/badge/Shopify-7AB55C?style=flat-square&logo=shopify&logoColor=white)
+![Liquid](https://img.shields.io/badge/Liquid-000?style=flat-square)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+ 
+Production storefront work: responsive layouts, reusable theme sections, better product-page UX.
+ 
+[**→ Visit Live Store**](https://www.graharatna.store/)
  
 </td>
 </tr>
 </table>
  
----
+<br/>
  
-## 🧰 Tech Stack
+## 〔 `04` 〕 How I Build
  
-<div align="center">
- 
-| | |
-|:--|:--|
-| **☕ Backend** | <img src="https://skillicons.dev/icons?i=java,spring,maven" /> |
-| **🌐 Frontend** | <img src="https://skillicons.dev/icons?i=html,css,js,react" /> |
-| **🗄️ Databases** | <img src="https://skillicons.dev/icons?i=mysql,oracle,mongodb" /> |
-| **🛠️ Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" /> |
- 
-<img src="https://img.shields.io/badge/Shopify%20Liquid-7AB55C?style=for-the-badge&logo=shopify&logoColor=white"/>
-<img src="https://img.shields.io/badge/REST%20APIs-0E75B6?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/JDBC-111827?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white"/>
-<img src="https://img.shields.io/badge/Spring%20Security-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white"/>
- 
-</div>
- 
----
- 
-## 🚀 Featured Projects
- 
-<table>
-<tr>
- 
-<td width="50%" valign="top">
- 
-### 📍 FixNear
-**Civic Issue Reporting & Resolution Platform**
-`React` `Spring Boot` `Spring Security` `JWT` `MongoDB`
- 
-A platform where citizens report local problems and authorities track and resolve them, with a bilingual (English/Bengali) interface. Built as a team MCA project.
- 
-- 🔐 JWT-based authentication and role-based access
-- 🌐 English / Bengali interface
-- 👥 Team project with faculty guidance
- 
-<a href="https://github.com/biswadip-s/REPO_NAME_FIXNEAR"><img src="https://img.shields.io/badge/View_Code-0E75B6?style=for-the-badge&logo=github"/></a>
- 
-</td>
- 
-<td width="50%" valign="top">
- 
-### 📚 LibraTrack
-**Library Management REST API**
-`Java` `Spring Boot` `MySQL` `REST`
- 
-A full-stack library management system built around a Spring Boot REST API.
- 
-- 🔁 Full CRUD: GET / POST / PUT / DELETE
-- 🗄️ Relational MySQL schema
-- ✅ Validation and custom exception handling
-- 🧪 Tested with Postman
- 
-<a href="https://github.com/biswadip-s/REPO_NAME_LIBRATRACK"><img src="https://img.shields.io/badge/View_Code-0E75B6?style=for-the-badge&logo=github"/></a>
- 
-</td>
- 
-</tr>
-<tr>
- 
-<td width="50%" valign="top">
- 
-### 🏋️ FitGo
-**Fitness & Grocery Management System**
-`Java` `SQL` `JavaScript` `HTML` `CSS`
- 
-A full-stack app for structured management of fitness and grocery records.
- 
-- 🔁 CRUD workflows
-- 🗄️ Normalized SQL database
-- 🧱 OOP-based Java backend
-- 📱 Responsive, mobile-first UI
- 
-<a href="https://github.com/biswadip-s/REPO_NAME_FITGO"><img src="https://img.shields.io/badge/View_Code-0E75B6?style=for-the-badge&logo=github"/></a>
- 
-</td>
- 
-<td width="50%" valign="top">
- 
-### 💎 GrahaRatna
-**Shopify Store Optimization (Live)**
-`Shopify Liquid` `JavaScript` `HTML` `CSS`
- 
-Real-world storefront customization focused on responsive layouts, reusable theme sections and better product-page usability.
- 
-- 🛍️ Live production store
-- 🧩 Reusable Liquid sections
-- 📱 Responsive design
- 
-<a href="https://www.graharatna.store/"><img src="https://img.shields.io/badge/Live_Store-7AB55C?style=for-the-badge&logo=shopify&logoColor=white"/></a>
- 
-</td>
- 
-</tr>
-</table>
- 
----
- 
-## 💼 Experience
- 
-**🏢 Deloitte Australia: Coding & Development Job Simulation** · *September 2026*
- 
-- Designed algorithms and applied core data-structure fundamentals
-- Performed data-model transformation tasks
-- Planned software development work and communicated technical decisions clearly
- 
----
- 
-## 📊 GitHub Analytics
- 
-<div align="center">
- 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=biswadip-s&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github&theme=tokyonight"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=biswadip-s&layout=compact&hide_border=true&langs_count=8&theme=tokyonight"/>
+```mermaid
+flowchart LR
+    A[💡 Idea] --> B[🗄️ Database Design]
+    B --> C[☕ Spring Boot API]
+    C --> D[🔐 JWT Security]
+    D --> E[⚛️ React UI]
+    E --> F[🚀 Deploy & Improve]
+    F -.feedback.-> A
+```
  
 <br/>
  
-<img width="70%" src="https://streak-stats.demolab.com?user=biswadip-s&theme=tokyonight&hide_border=true"/>
+## 〔 `05` 〕 Journey
+ 
+| 📅 When | 🏁 Milestone |
+|:--|:--|
+| **2025** | Graduated **BCA** — Techno India Institute of Technology |
+| **2025 →** | Started **MCA** at RCCIIT, Kolkata |
+| **2026** | Shipped **LibraTrack**, **FitGo**, and a live **Shopify store** |
+| **Sep 2026** | Completed the **Deloitte** Coding & Development Job Simulation |
+| **2026–27** | Building **FixNear** with a team — React + Spring Boot + JWT + MongoDB |
+| **Next** | First developer role • open-source contributions |
  
 <br/>
  
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=biswadip-s&bg_color=0F172A&color=38BDF8&line=0E75B6&point=FFFFFF&area=true&hide_border=true"/>
- 
-</div>
- 
----
- 
-## 🎯 2026–27 Goals
- 
-| 🚀 Focus | 🎯 Goal |
-|:--|:--|
-| 💻 Building | Real-world, production-quality applications |
-| ☕ Learning | Advanced Java, Spring Boot, microservices basics |
-| 🏗️ Improving | Backend architecture and database design |
-| 🌱 Exploring | Open-source contributions |
-| 🎓 Completing | MCA with strong project work |
- 
----
- 
-## 🤝 Let's Work Together
- 
-I'm open to **internships, full-time developer roles and freelance projects** (web apps, REST APIs, Shopify customization).
+## 〔 `06` 〕 GitHub Stats
  
 <div align="center">
  
-<a href="https://github.com/biswadip-s"><img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://biswadip-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0E75B6?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-<a href="https://biswadip-portfolio.vercel.app/resume.pdf"><img src="https://img.shields.io/badge/Resume-475569?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"/></a>
-<a href="mailto:biswadipsamadder@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=biswadip-s&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&theme=radical"/>
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=biswadip-s&layout=compact&hide_border=true&langs_count=8&theme=radical"/>
+ 
+<img width="75%" src="https://streak-stats.demolab.com?user=biswadip-s&theme=radical&hide_border=true"/>
+ 
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=biswadip-s&theme=react-dark&hide_border=true&area=true&color=00F5D4&line=9B5DE5&point=FFFFFF"/>
+ 
+</div>
+ 
+<br/>
+ 
+## 〔 `07` 〕 Currently Levelling Up
+ 
+<div align="center">
+ 
+![Advanced Java](https://img.shields.io/badge/Advanced_Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![System Design](https://img.shields.io/badge/System_Design_Basics-9B5DE5?style=for-the-badge)
+![DSA](https://img.shields.io/badge/DSA_Practice-F15BB5?style=for-the-badge)
+![Open Source](https://img.shields.io/badge/Open_Source-00F5D4?style=for-the-badge&logo=opensourceinitiative&logoColor=black)
+ 
+</div>
+ 
+<br/>
+ 
+## 〔 `08` 〕 Let's Build Something
+ 
+> **Hiring a developer or need a web app, REST API or Shopify customization?**
+> I'm available for **internships, full-time roles and freelance work.** Reach out, I reply fast.
+ 
+<div align="center">
+ 
+<a href="mailto:biswadipsamadder@gmail.com"><img src="https://img.shields.io/badge/📧_biswadipsamadder@gmail.com-F15BB5?style=for-the-badge"/></a>
+<a href="https://biswadip-portfolio.vercel.app/"><img src="https://img.shields.io/badge/🌐_View_Portfolio-00F5D4?style=for-the-badge&logoColor=black"/></a>
  
 <br/><br/>
  
-### ✨ Build. Learn. Improve. Repeat.
+<sub>⭐ If you like what you see, drop a star on my repos.</sub>
  
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:0E75B6,100:0F172A&height=120&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=110&section=footer" width="100%"/>
  
 </div>
  
