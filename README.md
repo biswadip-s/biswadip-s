@@ -6,7 +6,7 @@
   <a href="https://biswadip-portfolio.vercel.app/"><img height="28" src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=a9fef7" alt="Portfolio" /></a>&nbsp;
   <a href="https://biswadip-portfolio.vercel.app/resume.pdf"><img height="28" src="https://img.shields.io/badge/Resume-fe428e?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume" /></a>&nbsp;
   <a href="mailto:biswadipsamadder@gmail.com"><img height="28" src="https://img.shields.io/badge/Email-f8d847?style=for-the-badge&logo=gmail&logoColor=141321" alt="Email" /></a>&nbsp;
-  <!-- Add your LinkedIn when ready:
+  <!-- Uncomment after adding your LinkedIn handle:
   <a href="https://www.linkedin.com/in/YOUR-HANDLE/"><img height="28" src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;
   -->
 </p>
@@ -75,6 +75,38 @@
 
 <br />
 
+### - What I do
+
+```javascript
+const biswadip = {
+  role: "Full-Stack Developer",
+  location: "Kolkata, India",
+  education: "MCA @ RCCIIT ('27) | BCA ('25)",
+  code: ["Java", "JavaScript", "SQL", "HTML", "CSS", "Liquid"],
+  stack: {
+    backend: ["Spring Boot", "Spring Security", "JWT", "REST APIs"],
+    frontend: ["React", "Next.js", "Vite"],
+    databases: ["MySQL", "MongoDB", "Oracle"],
+    tools: ["Git", "Maven", "Postman", "Render", "Vercel"],
+  },
+  currentlyLive: {
+    fixnear: "https://fixnear-mu.vercel.app",
+    graharatna: "https://www.graharatna.store",
+    portfolio: "https://biswadip-portfolio.vercel.app",
+  },
+  openToWork: true, // Full-time • Internships • Freelance
+  contact: "biswadipsamadder@gmail.com",
+};
+
+function build(project) {
+  return `Schema → API → Auth → UI → Deployed 🚀 (${project})`;
+}
+
+console.log(build("your next idea"));
+```
+
+<br />
+
 ### - Featured Projects...
 
 <table>
@@ -127,14 +159,6 @@ Library management CRUD REST API with validation, custom exception handling, and
 
 <p align="center">
   <sub>Also check out: <a href="https://github.com/biswadip-s/biswadip-portfolio"><strong>biswadip-portfolio</strong></a> (Next.js · <a href="https://biswadip-portfolio.vercel.app/">live</a>) &nbsp;·&nbsp; <a href="https://github.com/biswadip-s/Python-NumPy-Worksheets"><strong>Python-NumPy-Worksheets</strong></a></sub>
-</p>
-
-<br />
-
-### - What I do
-
-<p align="center">
-  <img src="https://media.giphy.com/media/f9XgHHnPnDjOF1hWpl/giphy.gif" width="420" alt="What I do GIF" />
 </p>
 
 <br />
