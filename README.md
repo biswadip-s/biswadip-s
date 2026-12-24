@@ -1,68 +1,122 @@
 # Biswadip Samadder
 
-Full-stack developer based in Kolkata, India. Mostly **Java, Spring Boot, React, SQL, and MongoDB**, plus **Shopify Liquid** for client storefronts.
-
-[Portfolio](https://biswadip-portfolio.vercel.app/) · [Resume](https://biswadip-portfolio.vercel.app/resume.pdf) · [Email](mailto:biswadipsamadder@gmail.com) · Open to full-time roles, internships & freelance
-
----
-
-### About
-
-I'm doing my **MCA at RCCIIT, Kolkata** (graduating 2027) after finishing my BCA in 2025 (7.16 CGPA). Most of my work sits on the backend and full-stack side: designing database schemas, writing Spring Boot REST APIs with proper auth and validation, and shipping React frontends to go with them. I also do production Shopify theme work when clients need faster or cleaner storefronts.
-
----
-
-### Projects
-
-#### [FitGo](https://github.com/biswadip-s/FitGo)
-Full-stack fitness, nutrition, and grocery app built with **React, Spring Boot, MongoDB, and Razorpay**. Handles end-to-end user flows and payments; cut manual record-keeping effort by roughly 49%.
-
-#### [GrahaRatna](https://www.graharatna.store/) *(Live Store)*
-Production Shopify storefront work using **Liquid and JavaScript**. Built reusable theme sections (saving ~6 hrs/week of repeat dev work) and cleaned up mobile UX across 95% of product pages.
-
-#### [FixNear](https://github.com/biswadip-s/fixnear)
-Team-built civic issue reporting and resolution portal using **Java 21, Spring Boot 3.4, React 18, Vite, MongoDB, and JWT auth**. Citizens can report local problems and track resolution, with English and বাংলা UI support.
-
-#### LibraTrack *(Private repo)*
-Library management REST API built with **Java, Spring Boot, and MySQL**. Focused on CRUD endpoints, request validation, custom exception handling, and a normalized schema tested in Postman. Happy to share API specs or walk through it on a call.
-
-**Other:** [biswadip-portfolio](https://github.com/biswadip-s/biswadip-portfolio) (`Next.js` · [Live](https://biswadip-portfolio.vercel.app/)) · [Python-NumPy-Worksheets](https://github.com/biswadip-s/Python-NumPy-Worksheets)
-
----
-
-### Stack
+Full-stack developer in **Kolkata, India** — building backend APIs, web apps, and Shopify storefronts.
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,spring,maven,react,nextjs,js,html,css,mysql,mongodb,oracle,git,postman,vscode" alt="Java, Spring Boot, Maven, React, Next.js, JavaScript, HTML, CSS, MySQL, MongoDB, Oracle, Git, Postman, VS Code" />
+  <a href="https://biswadip-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0969da?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://biswadip-portfolio.vercel.app/resume.pdf"><img src="https://img.shields.io/badge/Resume-24292f?style=flat-square&logo=readthedocs&logoColor=white" alt="Resume" /></a>
+  <a href="mailto:biswadipsamadder@gmail.com"><img src="https://img.shields.io/badge/Email-1f883d?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-| Area | Tools |
+<sub>Open to full-time roles, internships, and freelance work · Replies within a day</sub>
+
+---
+
+## About
+
+I'm pursuing an **MCA at RCCIIT, Kolkata** (2027) after completing my BCA in 2025 (7.16/10). I mostly work on **Java, Spring Boot, React, SQL, and MongoDB** — designing relational and document schemas, building authenticated REST APIs, and shipping clean frontends. I also take on **Shopify Liquid** theme work for live stores.
+
+---
+
+## Selected Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+
+### [FitGo](https://github.com/biswadip-s/FitGo)
+<sub>React · Spring Boot · MongoDB · Razorpay</sub>
+
+Full-stack fitness, nutrition, and grocery platform with end-to-end user flows and Razorpay checkout. Cut manual record-keeping effort by roughly **49%**.
+
+[Source code →](https://github.com/biswadip-s/FitGo)
+
+    </td>
+    <td width="50%" valign="top">
+
+### [GrahaRatna](https://www.graharatna.store/)
+<sub>Shopify · Liquid · JavaScript</sub>
+
+Production storefront customization. Built reusable theme sections (saving **~6 hrs/week** of repeat dev work) and improved mobile UX across **95%** of product pages.
+
+[Visit live store →](https://www.graharatna.store/)
+
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+
+### [FixNear](https://github.com/biswadip-s/fixnear)
+<sub>Java 21 · Spring Boot 3.4 · React 18 · Vite · MongoDB · JWT</sub>
+
+Team-built civic issue reporting and resolution portal. Residents can report local problems and track status, with **English / বাংলা** support.
+
+[Source code →](https://github.com/biswadip-s/fixnear)
+
+    </td>
+    <td width="50%" valign="top">
+
+### LibraTrack
+<sub>Java · Spring Boot · MySQL · Postman</sub>
+
+Library management REST API focused on CRUD workflows, request validation, custom exception handling, and a normalized schema tested with Postman.
+
+<sub>*Private repo — API specs & walkthrough on request*</sub>
+
+    </td>
+  </tr>
+</table>
+
+<sub>**Also:** [biswadip-portfolio](https://github.com/biswadip-s/biswadip-portfolio) (Next.js · [live](https://biswadip-portfolio.vercel.app/)) · [Python-NumPy-Worksheets](https://github.com/biswadip-s/Python-NumPy-Worksheets)</sub>
+
+---
+
+## Stack
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,maven,react,js,html,css,mysql,mongodb,oracle,git,github,postman,vscode&perline=7&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,spring,maven,react,js,html,css,mysql,mongodb,oracle,git,github,postman,vscode&perline=7&theme=light" />
+    <img src="https://skillicons.dev/icons?i=java,spring,maven,react,js,html,css,mysql,mongodb,oracle,git,github,postman,vscode&perline=7" alt="Tech stack icons" />
+  </picture>
+</p>
+
+| Layer | Technologies |
 | :--- | :--- |
 | **Backend** | Java 21, Spring Boot, Spring Security, JWT, REST APIs, JDBC, Maven |
 | **Frontend** | React, Next.js, Vite, JavaScript, HTML, CSS |
 | **Databases** | MySQL, MongoDB, Oracle |
-| **Storefront & Tooling** | Shopify Liquid, Git, GitHub, Postman, VS Code |
+| **Storefront & Tools** | Shopify Liquid, Git, GitHub, Postman, VS Code |
 
 ---
 
-### Education & Experience
+## Education & Experience
 
 - **Deloitte Technology — Coding & Development Job Simulation** · *Sep 2026*  
-  Worked through algorithm design, data structures, data modeling, and technical planning tasks.
+  Algorithm design, data structures, data modeling, and technical planning.
 - **MCA** — RCC Institute of Information Technology (RCCIIT), Kolkata · *Expected 2027*
-- **BCA** — Techno India Institute of Information Technology, Kolkata · *2025 · 7.16/10*
+- **BCA** — Techno India Institute of Information Technology, Kolkata · *2025 · CGPA 7.16/10*
 
 ---
 
-### Activity
+## Activity
 
 <p>
-  <img height="155" src="https://github-readme-stats.vercel.app/api?username=biswadip-s&show_icons=true&hide_border=true&include_all_commits=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" alt="GitHub Stats" />
-  <img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=biswadip-s&layout=compact&hide_border=true&langs_count=6&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top Languages" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=biswadip-s&show_icons=true&include_all_commits=true&border_radius=8&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=biswadip-s&show_icons=true&include_all_commits=true&border_radius=8&bg_color=ffffff&border_color=d0d7de&title_color=0969da&icon_color=0969da&text_color=1f2328" />
+    <img height="152" src="https://github-readme-stats.vercel.app/api?username=biswadip-s&show_icons=true&include_all_commits=true&border_radius=8&bg_color=0d1117&border_color=30363d&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" alt="GitHub stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=biswadip-s&layout=compact&langs_count=6&border_radius=8&bg_color=0d1117&border_color=30363d&title_color=58a6ff&text_color=c9d1d9" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=biswadip-s&layout=compact&langs_count=6&border_radius=8&bg_color=ffffff&border_color=d0d7de&title_color=0969da&text_color=1f2328" />
+    <img height="152" src="https://github-readme-stats.vercel.app/api/top-langs/?username=biswadip-s&layout=compact&langs_count=6&border_radius=8&bg_color=0d1117&border_color=30363d&title_color=58a6ff&text_color=c9d1d9" alt="Top languages" />
+  </picture>
 </p>
 
 ---
 
-### Contact
+## Get in Touch
 
-If you're hiring for a backend or full-stack role, or need help with a web app, REST API, or Shopify store, reach out at **[biswadipsamadder@gmail.com](mailto:biswadipsamadder@gmail.com)**. I usually reply within a day.
+Hiring for a Java / full-stack role, or need a web app, REST API, or Shopify store built?  
+Email me at **[biswadipsamadder@gmail.com](mailto:biswadipsamadder@gmail.com)** or browse my work at **[biswadip-portfolio.vercel.app](https://biswadip-portfolio.vercel.app/)**.
