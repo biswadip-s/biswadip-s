@@ -46,12 +46,13 @@ Production storefront customization. Built reusable theme sections (saving **~6 
   <tr>
     <td width="50%" valign="top">
 
-### [FixNear](https://github.com/biswadip-s/fixnear)
+### [FixNear](https://fixnear-mu.vercel.app)
 <sub>Java 21 · Spring Boot 3.4 · React 18 · Vite · MongoDB · JWT</sub>
 
 Team-built civic issue reporting and resolution portal. Residents can report local problems and track status, with **English / বাংলা** support.
 
-[Source code →](https://github.com/biswadip-s/fixnear)
+[Live demo →](https://fixnear-mu.vercel.app) · [Source →](https://github.com/biswadip-s/fixnear)  
+<sub>*Free-tier API sleeps when idle (~40s first load)*</sub>
 
     </td>
     <td width="50%" valign="top">
