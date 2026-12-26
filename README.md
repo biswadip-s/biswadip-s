@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/biswadip-s">
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=2600&pause=900&color=2FA68F&center=true&vCenter=true&width=520&height=42&lines=Full-Stack+Developer+%7C+Kolkata%2C+India;Java+21+%26+Spring+Boot+Backend+Engineer;Servlets%2C+JSP%2C+JDBC+%26+MySQL+Builder;Shopify+Liquid+%26+Modern+UI+Developer" alt="Typing animation" />
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=2600&pause=900&color=2FA68F&center=true&vCenter=true&width=520&height=42&lines=Full-Stack+Developer;Java+21+%26+Spring+Boot+Backend+Engineer;Servlets%2C+JSP%2C+JDBC+%26+MySQL+Builder;Shopify+Liquid+%26+Modern+UI+Developer" alt="Typing animation" />
   </a>
 </p>
 
