@@ -39,7 +39,7 @@
 
 I build end-to-end web applications — from relational & document schemas to secure REST APIs, real-time queues, and clean responsive interfaces.
 
-- Pursuing **MCA @ RCCIIT, Kolkata** (`2027`) &nbsp;·&nbsp; **BCA** (`2025`, `7.16/10`)
+- Pursuing **MCA @ RCCIIT** (`2027`) &nbsp;·&nbsp; **BCA** (`2025`, `7.16/10`)
 - Core stack: **Java 21, Spring Boot, Servlets/JSP, JDBC, React, MySQL & MongoDB**
 - Also customizing live **Shopify** storefronts with **Liquid & JavaScript**
 - Completed **Deloitte Technology — Coding & Development Job Simulation** (*Sep 2026*)
@@ -52,7 +52,6 @@ I build end-to-end web applications — from relational & document schemas to se
 ```javascript
 const biswadip = {
   role: "Full-Stack Developer",
-  location: "Kolkata, India",
   education: "MCA @ RCCIIT ('27) | BCA ('25)",
   languages: ["Java", "JavaScript", "SQL", "HTML", "CSS", "Liquid"],
   stack: {
